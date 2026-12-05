@@ -1,0 +1,6 @@
+.env
+*.bak*
+cache_*
+__pycache__/
+_*.py
+STOP
